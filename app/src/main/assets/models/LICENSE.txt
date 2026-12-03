@@ -1,0 +1,14 @@
+Model licenses
+
+Polyy.AI — koi.glb, clown.glb, goldfish.glb
+  Source: 3D Fish Pack (polyy.ai / itch.io)
+  License: CC0 1.0 Universal
+  https://creativecommons.org/publicdomain/zero/1.0/
+
+ffish.asia — carp, crucian, flounder, catfish, eel, bass,
+  mandarin (Coreoperca kawamebari), croaker (Pennahia argentata),
+  hairtail (Trichiurus lepturus), salmon (Oncorhynchus nerka), tuna (Thunnus albacares)
+  Source: Sketchfab downloads of ffish.asia CC0 photogrammetry scans
+  License: CC0 1.0 Universal
+  Remeshed / vertex-color baked; shipped as lod/max|ultra|extreme|high|med|low plus a med root copy.
+  https://creativecommons.org/publicdomain/zero/1.0/

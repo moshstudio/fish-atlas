@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fish Atlas</string>
+    <string name="app_name_alt">鱼类图鉴</string>
+    <string name="search_hint">Search Chinese, English, or scientific name</string>
+    <string name="filter_all">All</string>
+    <string name="filter_fresh">Freshwater</string>
+    <string name="filter_salt">Marine</string>
+    <string name="filter_brackish">Estuary</string>
+    <string name="filter_migratory">Migratory</string>
+    <string name="empty">No fish matches that search.</string>
+    <string name="disclaimer">Models are shaped from each species’ body plan and typical colors, then animated. They are for learning form, not scanned specimens. Color and size change with age and water.</string>
+    <string name="back">Back</string>
+    <string name="gesture_hint">Drag to rotate · Pinch to zoom · Double-tap to reset</string>
+    <string name="focus_whole">Whole</string>
+    <string name="focus_head">Head</string>
+    <string name="focus_scales">Scales</string>
+    <string name="focus_tail">Tail</string>
+    <string name="label_scientific">Scientific name</string>
+    <string name="label_family">Family</string>
+    <string name="label_water">Water</string>
+    <string name="label_length">Size</string>
+    <string name="label_diet">Diet</string>
+    <string name="label_range">Range</string>
+    <string name="water_fresh">Freshwater</string>
+    <string name="water_salt">Marine</string>
+    <string name="water_brackish">Estuary and coastal</string>
+    <string name="water_migratory">Migratory</string>
+</resources>

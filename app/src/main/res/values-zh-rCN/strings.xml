@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">鱼类图鉴</string>
+    <string name="app_name_alt">Fish Atlas</string>
+    <string name="search_hint">搜索中文名、英文名或学名</string>
+    <string name="filter_all">全部</string>
+    <string name="filter_fresh">淡水</string>
+    <string name="filter_salt">海水</string>
+    <string name="filter_brackish">河口</string>
+    <string name="filter_migratory">洄游</string>
+    <string name="empty">没有找到这种鱼。</string>
+    <string name="disclaimer">模型按每种鱼的体型和常见体色生成，并做了游动动画，用来观察形态，不是扫描标本。体色和大小会随年龄、水域变化。</string>
+    <string name="back">返回</string>
+    <string name="gesture_hint">单指拖动旋转 · 双指放大 · 双击重置</string>
+    <string name="focus_whole">全身</string>
+    <string name="focus_head">头部</string>
+    <string name="focus_scales">鳞片</string>
+    <string name="focus_tail">尾部</string>
+    <string name="label_scientific">学名</string>
+    <string name="label_family">科</string>
+    <string name="label_water">水域</string>
+    <string name="label_length">体型</string>
+    <string name="label_diet">食性</string>
+    <string name="label_range">分布</string>
+    <string name="water_fresh">淡水</string>
+    <string name="water_salt">海水</string>
+    <string name="water_brackish">河口与近海</string>
+    <string name="water_migratory">洄游</string>
+</resources>
